@@ -16,7 +16,8 @@ export default class ActiveReaderTextInput extends H5P.EventDispatcher {
     super();
 
     Util.addMixins(
-      ActiveReaderTextInput, [XAPI, QuestionTypeContract]
+      ActiveReaderTextInput,
+      [XAPI, QuestionTypeContract]
     );
 
     this.score = 0;

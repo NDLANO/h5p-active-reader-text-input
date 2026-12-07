@@ -18,7 +18,8 @@ export default class Button {
     // Button
     this.dom = document.createElement('button');
     this.dom.classList.add(
-      'h5p-joubelui-button', 'h5p-reader-question-button-submit'
+      'h5p-joubelui-button',
+      'h5p-reader-question-button-submit'
     );
 
     if (this.params.charactersLimit === 0) {
